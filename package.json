@@ -1,0 +1,27 @@
+{
+  "name": "@local/dsh-prompt-presets",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Adjust the system prompt before a conversation starts, switch between presets, and insert constructed user and assistant messages.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "core.js", "messages.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md"],
+  "engines": { "dsh": "^0.3.0-rc.4" },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": "*",
+    "@deepseek-ai/schemastery": "*",
+    "zod": "*"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-client-ui-settings"]
+    }
+  }
+}

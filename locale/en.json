@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt presets",
+    "description": "Adjusts the system prompt before a conversation starts: a preset inserts text before or after the built-in prompt, or replaces it, and can open a conversation with prepared user and assistant messages. Create presets and choose the default in Settings > Prompt presets. In a conversation, type /prompt to switch presets (/prompt use <id>), change the system prompt for that conversation only (/prompt before, after, replace), or insert messages (/prompt user, /prompt assistant, /prompt play). Constructed assistant messages are recorded without a model request, under the conversation's current model. Replacing the system prompt also removes the built-in instructions and other plugins' prompt text. Turning the plugin off restores the unchanged system prompt from the next message."
+  }
+}

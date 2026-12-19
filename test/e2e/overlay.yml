@@ -1,0 +1,36 @@
+# End-to-end overlay for an isolated `sdk-minimal` profile: no SDK transport, a fake
+# model provider, the command registry, the plugin under test, and the scenario driver.
+- id: sdk-app-startup
+  disabled: true
+- id: sdk-jsonrpc-server
+  disabled: true
+- insert:
+    - id: commands
+      name: '@deepseek-ai/dsh-commands'
+    - id: e2e-fake-llm
+      name: './fake-llm.js'
+    - id: prompt-presets
+      name: '@local/dsh-prompt-presets'
+      config:
+        defaultPreset: shots
+        placeholder: PH
+        language: en
+        presets:
+          - id: shots
+            name: Few Shots
+            position: before
+            system: SYS-BEFORE
+            messages:
+              - { role: user, content: Q1 }
+              - { role: assistant, content: A1 }
+              - { role: assistant, content: A2 }
+              - { role: user, content: TAIL }
+          - id: raw
+            name: Raw Prompt
+            position: replace
+            system: ONLY-THIS
+          - id: suffix
+            position: after
+            system: SYS-AFTER
+    - id: e2e-driver
+      name: './driver.js'
