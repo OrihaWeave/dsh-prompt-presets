@@ -4,7 +4,7 @@ DeepSeek Harness 插件：在对话开始前调整系统提示词，在预设之
 
 ## 安装
 
-在 DSH 的 **插件 > 添加插件** 中输入包名 `@orihaweave/dsh-prompt-presets`。
+在 DSH 的 **插件 > 添加插件** 中输入包名 `@orifeather/dsh-prompt-presets`。
 
 需要 DSH 0.3.0-rc.4 及以上的 0.3.x 版本。
 

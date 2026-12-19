@@ -1,5 +1,5 @@
 {
-  "name": "@orihaweave/dsh-prompt-presets",
+  "name": "@orifeather/dsh-prompt-presets",
   "version": "1.0.0",
   "type": "module",
   "description": "Adjust the system prompt before a conversation starts, switch between presets, and insert constructed user and assistant messages.",

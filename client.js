@@ -1,6 +1,6 @@
 /* Prompt presets — Settings page (browser half). Plain script in the Client module format. */
 window.__ModuleLoader__.load({
-  id: '@orihaweave/dsh-prompt-presets',
+  id: '@orifeather/dsh-prompt-presets',
   factory(require) {
     const React = require('react')
     const h = React.createElement

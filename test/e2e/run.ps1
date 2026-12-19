@@ -36,9 +36,9 @@ if (-not (Test-Path (Join-Path $profileDir 'package.json'))) {
 # Link the package the way a profile installation does, so its Host imports resolve.
 $manifestPath = Join-Path $profileDir 'package.json'
 $manifest = Get-Content -Raw $manifestPath | ConvertFrom-Json
-$manifest.dependencies = [pscustomobject]@{ '@orihaweave/dsh-prompt-presets' = 'link:' + ($package -replace '\\', '/') }
+$manifest.dependencies = [pscustomobject]@{ '@orifeather/dsh-prompt-presets' = 'link:' + ($package -replace '\\', '/') }
 [System.IO.File]::WriteAllText($manifestPath, ($manifest | ConvertTo-Json -Depth 8), [System.Text.UTF8Encoding]::new($false))
-$scope = Join-Path $profileDir 'node_modules\@orihaweave'
+$scope = Join-Path $profileDir 'node_modules\@orifeather'
 New-Item -ItemType Directory -Force -Path $scope | Out-Null
 $link = Join-Path $scope 'dsh-prompt-presets'
 if (-not (Test-Path $link)) { New-Item -ItemType Junction -Path $link -Target $package | Out-Null }
