@@ -1,4 +1,4 @@
 - insert:
     - id: prompt-presets
-      name: '@local/dsh-prompt-presets'
+      name: '@orihaweave/dsh-prompt-presets'
       config: {}

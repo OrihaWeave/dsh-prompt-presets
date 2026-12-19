@@ -10,7 +10,7 @@
     - id: e2e-fake-llm
       name: './fake-llm.js'
     - id: prompt-presets
-      name: '@local/dsh-prompt-presets'
+      name: '@orihaweave/dsh-prompt-presets'
       config:
         defaultPreset: shots
         placeholder: PH

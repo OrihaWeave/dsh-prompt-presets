@@ -2,6 +2,12 @@
 
 DeepSeek Harness 插件：在对话开始前调整系统提示词，在预设之间切换，并在对话中插入构造的用户和助手消息。
 
+## 安装
+
+在 DSH 的 **插件 > 添加插件** 中输入包名 `@orihaweave/dsh-prompt-presets`。
+
+需要 DSH 0.3.0-rc.4 及以上的 0.3.x 版本。
+
 ## 使用
 
 ### 设置页
@@ -67,3 +73,7 @@ $env:ELECTRON_RUN_AS_NODE = '1'; & $env:DSH_NODE_EXECUTABLE test\core.test.mjs
 # 端到端：隔离的 profile + 假模型，不产生模型请求，不影响当前 profile
 powershell -ExecutionPolicy Bypass -File test\e2e\run.ps1
 ```
+
+## 许可证
+
+[MIT](LICENSE)
